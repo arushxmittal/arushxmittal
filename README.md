@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Arush Mittal<br><br>🎓 Second-year Computer Science student at Chitkara University<br>💻 Passionate about Full Stack Development and Problem Solving<br>🚀 Currently exploring Web Development, Data Structures, and Open Source<br><br>I enjoy building scalable applications, learning new technologies, and turning ideas into real-world projects.<br><br>⚡ Always curious, always building.
+Hi 👋, I'm Arush Mittal<br>💻 Passionate about Full Stack Development and Problem Solving<br>🚀 Currently exploring Web Development, Data Structures, and Open Source<br><br>I enjoy building scalable applications, learning new technologies, and turning ideas into real-world projects.<br><br>⚡ Always curious, always building.
 
 
 # 💻 Tech Stack:
